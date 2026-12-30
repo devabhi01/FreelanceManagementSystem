@@ -1,0 +1,6 @@
+.venv/
+.env
+demo.json*
+__pycache__/
+build/
+forma-aws.zip
